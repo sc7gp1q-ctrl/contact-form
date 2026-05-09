@@ -2,6 +2,8 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ContactController;
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\AdminController;
 
 /*
 |--------------------------------------------------------------------------
@@ -20,4 +22,12 @@ use App\Http\Controllers\ContactController;
 
 Route::get('/', [ContactController::class, 'index']);
 Route::post('/contacts/confirm', [ContactController::class, 'confirm']);
-Route::post('/contacts', [ContactController::class, 'store']);
+Route::post('/contacts/store', [ContactController::class, 'store']);
+
+Route::get('/register', [AuthController::class, 'register']);
+Route::post('/auth/store', [AuthController::class, 'store']);
+Route::get('/login', [AuthController::class, 'login']);
+Route::post('/auth/login', [AuthController::class, 'authenticate']);
+Route::middleware('auth')->group(function () {
+    Route::get('/admin', [AdminController::class, 'admin']);
+});

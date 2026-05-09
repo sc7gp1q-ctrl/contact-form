@@ -6,7 +6,10 @@
 @section('content')
     <div class="thanks__content">
       <div class="thanks__heading">
-        <h2>お問い合わせありがとうございます</h2>
+        <h2>お問い合わせありがとうございました</h2>
+      </div>
+      <div class="thanks__button">
+          <button class="thanks__button-home" type="button" onclick="location.href='/'">HOME</button>
       </div>
     </div>
 @endsection
