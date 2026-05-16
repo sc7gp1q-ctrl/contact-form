@@ -127,16 +127,16 @@
           </div>
           <div class="form__group-content">
             <div class="form__input--select">
-              <select name="categry_id" id="categry_id" class="categry_id-select">
+              <select name="category_id" id="category_id" class="category_id-select">
                 <option value="">選択してください</option>
-                @foreach($categry_id as $category)
-                  <option value="{{ $category->id }}" {{ old('categry_id') == $category->id ? 'selected' : '' }}>{{ $category->content }}</option>
+                @foreach($category_id as $category)
+                  <option value="{{ $category->id }}" {{ old('category_id') == $category->id ? 'selected' : '' }}>{{ $category->content }}</option>
                 @endforeach
              </select>
             </div>
             <div class="form__error">
               <!--バリデーション機能を実装したら記述します。-->
-              @error('categry_id')
+              @error('category_id')
                 <span class="form__error-message">{{ $message }}</span>
               @enderror
             </div>

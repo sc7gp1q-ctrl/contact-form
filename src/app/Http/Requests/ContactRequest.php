@@ -33,7 +33,7 @@ class ContactRequest extends FormRequest
             'tel' => ['required', 'numeric', 'digits_between:10,11'],
             'address' => ['required', 'string', 'max:255'],
             'building' => ['nullable', 'string', 'max:255'],
-            'categry_id' => ['required'],
+            'category_id' => ['required'],
             'detail' => ['required', 'string', 'max:120'],
         ];
     }
@@ -59,7 +59,7 @@ class ContactRequest extends FormRequest
             'address.max' => '住所は255文字以内で入力してください。',
             'building.string' => '建物名は文字列で入力してください。',
             'building.max' => '建物名は255文字以内で入力してください。',
-            'categry_id.required' => 'お問い合わせの種類は選択必須です。',
+            'category_id.required' => 'お問い合わせの種類は選択必須です。',
             'detail.required' => 'お問い合わせ内容は必須です。',
             'detail.string' => 'お問い合わせ内容は文字列で入力してください。',
             'detail.max' => 'お問い合わせ内容は120文字以内で入力してください。',  

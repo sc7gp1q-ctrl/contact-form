@@ -15,8 +15,8 @@ class CreateContactsTable extends Migration
     {
         Schema::create('contacts', function (Blueprint $table) {
             $table->id();
-            $table->unsignedBigInteger('categry_id');
-            $table->foreign('categry_id')->references('id')->on('categry_id');
+            $table->unsignedBigInteger('category_id');
+            $table->foreign('category_id')->references('id')->on('category_id');
             $table->string('first_name');
             $table->string('last_name');
             $table->tinyInteger('gender');
